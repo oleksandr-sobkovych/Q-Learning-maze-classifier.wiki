@@ -1,4 +1,12 @@
-===Тематика===
+# Table of Contents:
++ **[Тематика](#subject)**
++ **[Реферовані документи](#referred)**
+    1. [A*-based Pathfinding in Modern Computer Games](#first)
+    2. [Q-Learning](#second)
+    3. [Transfer of Experience between Reinforcement Learning Environments with Progressive Difficulty](#third)
+
+
+<a name="subject"/>
 # Тематика: Pathfinding Algorithms, Q Learning, Front End and Back End Web Development
 
 1) Лабіринти можна представляти не лише у вигляді двовимірних масивів, але й графів, тож буде робота з різними структурами даних. Отримання цих лабіринтів від користувачів соціальних мереж (наприклад, Twitter) гарантує наявність другої частини теми в проекті.
@@ -15,6 +23,8 @@
 12) Якщо у дослідженні будуть брати участь інші студенти, користуватимемося TeamHub або подібними ресурсами.
 
 
+<a name="referred"/>
+<a name="first"/>
 ## A*-based Pathfinding in Modern Computer Games
 (пошук шляху на базі A* в комп’ютерних іграх станом на 2011 рік)
 
@@ -30,6 +40,7 @@
 ### [Ресурс](https://www.researchgate.net/profile/Xiao_Cui7/publication/267809499_A-based_Pathfinding_in_Modern_Computer_Games/links/54fd73740cf270426d125adc.pdf)
 
 
+<a name="second"/>
 ## Q-Learning
 
 ### Зміст: 
@@ -43,6 +54,7 @@
 ### [Ресурс](https://link.springer.com/content/pdf/10.1007/BF00992698.pdf)
 
 
+<a name="third"/>
 ## Transfer of Experience between Reinforcement Learning Environments with Progressive Difficulty
 (ця стаття відноситься швидше до мети ніж до частини реалізації проекту)
 

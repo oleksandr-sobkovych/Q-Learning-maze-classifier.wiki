@@ -25,7 +25,10 @@
 
 
 <a name="referred"/>
+
+# Реферовані документи
 <a name="first"/>
+
 ## A*-based Pathfinding in Modern Computer Games
 (пошук шляху на базі A* в комп’ютерних іграх станом на 2011 рік)
 
@@ -42,6 +45,7 @@
 
 
 <a name="second"/>
+
 ## Q-Learning
 
 ### Зміст: 
@@ -56,6 +60,7 @@
 
 
 <a name="third"/>
+
 ## Transfer of Experience between Reinforcement Learning Environments with Progressive Difficulty
 (ця стаття відноситься швидше до мети ніж до частини реалізації проекту)
 
